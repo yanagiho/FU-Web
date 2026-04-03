@@ -1,0 +1,18 @@
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(76, 201, 240, 0.2);
+    border-radius: 12px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(76, 201, 240, 0.15);
+    border-color: rgba(76, 201, 240, 0.4);
+}
+
+.hover:active {
+    transform: translateY(0);
+}
